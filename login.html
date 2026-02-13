@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2>Welcome Back</h2>
+      <p>Please login to your dashboard</p>
+
+      <input type="text" id="username" placeholder="Enter your name">
+      <button onclick="login()">Login</button>
+    </div>
+  </div>
+
+<script>
+function login() {
+  const user = document.getElementById("username").value;
+
+  if (user.trim() === "") {
+    alert("Please enter your name!");
+    return;
+  }
+
+  localStorage.setItem("user", user);
+  window.location.href = "dashboard.html";
+}
+</script>
+
+</script>
+
+</body>
+</html>
